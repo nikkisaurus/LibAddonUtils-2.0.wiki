@@ -1,4 +1,4 @@
-# Item Caching
+# Caching
 
 ## **lib:Cache(_Type, id, callback, args_)**
 
