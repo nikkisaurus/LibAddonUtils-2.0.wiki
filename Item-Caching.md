@@ -5,7 +5,7 @@ Caches either the supplied item or currency.
 ### **Args**
 
 -   **Type**: "item" or "currency"
--   See CacheItem for the remainder of arguments.
+-   See [CacheItem](#libcacheitemitemid-callback-args) for the remainder of arguments.
 
 ### **Usage**
 
