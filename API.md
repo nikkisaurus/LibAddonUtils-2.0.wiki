@@ -116,7 +116,7 @@ Colors the supplied fontstring.
 **Args**
 
 -   **str**: string to be colored
--   **color**: see [ChatColors]()
+-   **color**: see [ChatColors](#chatcolors)
 
 **Returns**
 
