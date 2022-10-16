@@ -4,12 +4,12 @@
 
 Caches either the supplied item or currency.
 
-### **Args**
+**Args**
 
 -   **Type**: "item" or "currency"
 -   See [CacheItem](#libcacheitemitemid-callback-args) for the remainder of arguments.
 
-### **Usage**
+**Usage**
 
 If you are dealing with data that may be either items or currencies, this method allows you to call the same callback function regardless of the _Type_.
 
@@ -17,13 +17,13 @@ If you are dealing with data that may be either items or currencies, this method
 
 Caches the supplied itemID.
 
-### **Args**
+**Args**
 
 -   **itemID**: the id of the item to be cached
 -   **callback**: a function to be called when the item has been successfully cached
 -   **args**: a table containing arguments to be passed to _callback_
 
-### **Usage**
+**Usage**
 
 ```lua
 lib:CacheItem(itemID, function(success, itemID, arg1, arg2, ...)
