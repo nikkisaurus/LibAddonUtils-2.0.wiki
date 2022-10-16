@@ -1,3 +1,11 @@
+## :Embed(target)
+
+Embeds this library into the target table.
+
+**Args**
+
+-   **target**: table object to embed the library into
+
 # Caching
 
 ## :Cache(_Type, id, callback, args_)
@@ -60,7 +68,7 @@ Formats the supplied integer
 
 -   the formatted integer as a string
 
-## :round(num, decimals, roundDown)
+## :round(_num, decimals, roundDown_)
 
 Rounds a number to x decimals.
 
@@ -109,7 +117,7 @@ Table containing opening color codes.
 -   **_WHITE_**
 -   **_YELLOW_**
 
-## :ColorFontString(str, color)
+## :ColorFontString(_str, color_)
 
 Colors the supplied fontstring.
 
@@ -122,7 +130,7 @@ Colors the supplied fontstring.
 
 -   the colored fontstring
 
-## :IncrementString(str, callback, args)
+## :IncrementString(_str, callback, args_)
 
 Adds an incremental number to the provided string.
 
@@ -148,7 +156,7 @@ Adds an incremental number to the provided string.
 
 ```
 
-## :StringToTitle(str)
+## :StringToTitle(_str_)
 
 Converts the provided string to title case.
 
@@ -159,3 +167,92 @@ Converts the provided string to title case.
 **Returns**
 
 -   the transformed fontstring
+
+# Table Manipulation
+
+## :CloneTable(_orig_)
+
+Recursively clones the supplied table.
+
+**Args**
+
+-   **orig**: table to be cloned
+
+**Returns**
+
+-   the cloned table
+
+## :GetTableKey(_tbl, value_)
+
+Finds the key of the supplied table value.
+
+**Args**
+
+-   **tbl**: table to be searched
+-   **value**: value to match
+
+**Returns**
+
+-   all matched keys
+
+## :pairs(tbl, _func_)
+
+Iterates through a table based on keys.
+
+**Args**
+
+-   **tbl**: table to be iterated
+-   **func**: custom sort function
+
+## :printt(_tbl, cond_)
+
+Prints out table keys/values.
+
+**Args**
+
+-   **tbl**: table to be printed
+-   **cond**:
+    -   **_1_** - prints key names
+    -   **_2_** - prints table values
+    -   **_nil_** - prints key/value pairs
+
+**Returns**
+
+-   the formatted integer as a string
+
+## :tcount(_tbl, key, value_)
+
+Counts the number of entries in a table.
+
+**Args**
+
+-   **tbl**: table to be counted
+-   **key**: only count table entries with keys that match this parameter
+-   **value**: only count table entries with values that match this parameter
+
+**Returns**
+
+-   the count as an integer
+
+## :tpairs(_tbl, callback, duration, key, value, sorting_)
+
+Throttles iterations over a table to one table entry per _duration_ seconds.
+
+**Args**
+
+-   **tbl**: table to be iterated
+-   **callback**: function to be called at each iteration
+    -   _tbl_ and the current key are passed as arguments to _callback_
+-   **duration**: number of seconds between each iteration, as an integer
+-   **key**: only iterate table entries with keys that match this paramater
+-   **value**: only iterate table entries with values that match this paramater
+-   **sorting**: custom sort func
+
+## :unpack(_tbl, default_)
+
+Unpacks tables with or without indexes (unlike the default behavior of unpack, which only accepts non-indexed tables), and allows you to specify a default table to return if _tbl_ cannot be unpacked.
+
+**Args**
+
+-   **tbl**: table to be unpacked
+-   **default**: table to unpack if _tbl_ is invalid
