@@ -26,7 +26,7 @@ In this example, my libs.xml is in the root folder:
 **3. Update your TOC.**
 
 ```
-## Interface: 80200
+## Interface: 100002
 ## Title: ExampleAddon
 ## Notes: This addon does cool stuff!
 ## Author: Me
