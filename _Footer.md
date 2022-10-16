@@ -1,1 +1,1 @@
-<center>[top](#)</center>
+[top](#)
