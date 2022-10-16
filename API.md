@@ -116,8 +116,46 @@ Colors the supplied fontstring.
 **Args**
 
 -   **str**: string to be colored
--   **color**: see [ChatColors](#chatcolors)
+-   **color**: see [ChatColors](#chatcolors).
 
 **Returns**
 
 -   the colored fontstring
+
+## :IncrementString(str, callback, args)
+
+Adds an incremental number to the provided string.
+
+**Args**
+
+-   **str**: string to be enumerated
+-   **callback**: a function to be called to validate if the string exists
+-   **args**: a table containing arguments to be passed to _callback_
+
+**Returns**
+
+-   the enumerated fontstring
+
+**Usage**
+
+```lua
+    lib:IncrementString("New", function(str, db)
+        -- str is supplied by the library
+        -- db is supplied in a table as the third argument of this library call
+        -- Return a boolean indicating whether or not we should continue enumerating
+        return db[str]
+    end, {db})
+
+```
+
+## :StringToTitle(str)
+
+Converts the provided string to title case.
+
+**Args**
+
+-   **str**: string to be transformed
+
+**Returns**
+
+-   the transformed fontstring
