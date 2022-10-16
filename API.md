@@ -248,6 +248,26 @@ Throttles iterations over a table to one table entry per _duration_ seconds.
 -   **value**: only iterate table entries with values that match this paramater
 -   **sorting**: custom sort func
 
+**Usage**
+
+```lua
+    lib:tpairs(largeTbl,
+        function(tbl, key)
+            -- tbl and key are supplied by the library
+
+            local value = tbl[key]
+            -- Do something with the table entry
+        end,
+        0.1, -- each entry will call *callback* after 0.1 seconds
+        nil, -- do not filter keys by key
+        nil, -- do not filter keys by value
+        function(a, b)
+            -- Sort table by descending keys
+            return a > b
+        end
+    )
+```
+
 ## :unpack(_tbl, default_)
 
 Unpacks tables with or without indexes (unlike the default behavior of unpack, which only accepts non-indexed tables), and allows you to specify a default table to return if _tbl_ cannot be unpacked.
