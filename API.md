@@ -50,6 +50,17 @@ lib:CacheItem(itemID, function(success, itemID, arg1, arg2, ...)
 end, {arg1, arg2, ...})
 ```
 
+# Frames
+
+## :AddSpecialFrame(_frame, frameName_)
+
+Adds the supplied frame to UISpecialFrames, allowing it to be hidden on escape pressed.
+
+**Args**
+
+-   **frame**: frame to be added
+-   **frameName**: global name to be associated with the frame
+
 # Number Manipulation
 
 ## :iformat(_i, fType, roundDown_)
