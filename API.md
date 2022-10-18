@@ -50,7 +50,7 @@ lib:CacheItem(itemID, function(success, itemID, arg1, arg2, ...)
 end, {arg1, arg2, ...})
 ```
 
-# Frames
+# Miscellaneous
 
 ## :AddSpecialFrame(_frame, frameName_)
 
@@ -60,6 +60,11 @@ Adds the supplied frame to UISpecialFrames, allowing it to be hidden on escape p
 
 -   **frame**: frame to be added
 -   **frameName**: global name to be associated with the frame
+-
+
+## :GetModifierString()
+
+Gets the string value of the modifier combination currently being pressed.
 
 # Number Manipulation
 
@@ -140,6 +145,15 @@ Colors the supplied fontstring.
 **Returns**
 
 -   the colored fontstring
+
+## :GetSubstring(_str, len_)
+
+Returns an abbreviated string with "..." to indicate the string has been cut off.
+
+**Args**
+
+-   **str**: string to be abbreviated
+-   **len**: length of string before abbreviating
 
 ## :IncrementString(_str, callback, args_)
 
